@@ -1,0 +1,150 @@
+[
+  {
+    "idVente": 1,
+    "dateVente": "2025-03-10T10:15:00Z",
+    "idClient": 1,
+    "total": 1547.00,
+    "modeVente": "Boutique",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 1, "qte": 1, "prixVente": 899.00 },
+      { "idArticle": 36, "qte": 1, "prixVente": 399.00 },
+      { "idArticle": 60, "qte": 1, "prixVente": 249.00 }
+    ]
+  },
+  {
+    "idVente": 2,
+    "dateVente": "2025-04-05T14:30:00Z",
+    "idClient": 2,
+    "total": 1916.00,
+    "modeVente": "EnLigne",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 3, "qte": 1, "prixVente": 799.00 },
+      { "idArticle": 22, "qte": 1, "prixVente": 349.00 },
+      { "idArticle": 24, "qte": 1, "prixVente": 69.00 },
+      { "idArticle": 26, "qte": 1, "prixVente": 499.00 }
+    ]
+  },
+  {
+    "idVente": 3,
+    "dateVente": "2025-04-20T09:20:00Z",
+    "idClient": 3,
+    "total": 898.00,
+    "modeVente": "Boutique",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 11, "qte": 1, "prixVente": 749.00 },
+      { "idArticle": 30, "qte": 1, "prixVente": 149.00 }
+    ]
+  },
+  {
+    "idVente": 4,
+    "dateVente": "2025-05-02T16:45:00Z",
+    "idClient": 1,
+    "total": 2185.00,
+    "modeVente": "Boutique",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 13, "qte": 1, "prixVente": 1299.00 },
+      { "idArticle": 76, "qte": 1, "prixVente": 129.00 },
+      { "idArticle": 31, "qte": 1, "prixVente": 99.00 },
+      { "idArticle": 50, "qte": 1, "prixVente": 109.00 },
+      { "idArticle": 38, "qte": 1, "prixVente": 549.00 }
+    ]
+  },
+  {
+    "idVente": 5,
+    "dateVente": "2025-05-15T11:10:00Z",
+    "idClient": 4,
+    "total": 998.00,
+    "modeVente": "EnLigne",
+    "etatVente": "EnCours",
+    "details": [
+      { "idArticle": 21, "qte": 1, "prixVente": 499.00 },
+      { "idArticle": 27, "qte": 1, "prixVente": 499.00 }
+    ]
+  },
+  {
+    "idVente": 6,
+    "dateVente": "2025-06-01T12:00:00Z",
+    "idClient": 5,
+    "total": 1183.00,
+    "modeVente": "Boutique",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 24, "qte": 1, "prixVente": 69.00 },
+      { "idArticle": 25, "qte": 2, "prixVente": 129.00 },
+      { "idArticle": 26, "qte": 1, "prixVente": 499.00 },
+      { "idArticle": 30, "qte": 1, "prixVente": 149.00 },
+      { "idArticle": 50, "qte": 1, "prixVente": 109.00 },
+      { "idArticle": 31, "qte": 1, "prixVente": 99.00 }
+    ]
+  },
+  {
+    "idVente": 7,
+    "dateVente": "2025-06-18T17:25:00Z",
+    "idClient": 2,
+    "total": 818.00,
+    "modeVente": "Boutique",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 12, "qte": 1, "prixVente": 699.00 },
+      { "idArticle": 43, "qte": 1, "prixVente": 119.00 }
+    ]
+  },
+  {
+    "idVente": 8,
+    "dateVente": "2025-07-03T13:05:00Z",
+    "idClient": 6,
+    "total": 3796.00,
+    "modeVente": "EnLigne",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 2, "qte": 1, "prixVente": 1299.00 },
+      { "idArticle": 65, "qte": 1, "prixVente": 549.00 },
+      { "idArticle": 64, "qte": 1, "prixVente": 349.00 },
+      { "idArticle": 19, "qte": 1, "prixVente": 1599.00 }
+    ]
+  },
+  {
+    "idVente": 9,
+    "dateVente": "2025-07-20T10:50:00Z",
+    "idClient": 1,
+    "total": 816.00,
+    "modeVente": "Boutique",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 53, "qte": 1, "prixVente": 79.00 },
+      { "idArticle": 59, "qte": 2, "prixVente": 119.00 },
+      { "idArticle": 26, "qte": 1, "prixVente": 499.00 }
+    ]
+  },
+  {
+    "idVente": 10,
+    "dateVente": "2025-08-11T15:40:00Z",
+    "idClient": 3,
+    "total": 2315.00,
+    "modeVente": "EnLigne",
+    "etatVente": "Validee",
+    "details": [
+      { "idArticle": 4, "qte": 1, "prixVente": 1199.00 },
+      { "idArticle": 7, "qte": 1, "prixVente": 349.00 },
+      { "idArticle": 23, "qte": 1, "prixVente": 299.00 },
+      { "idArticle": 62, "qte": 1, "prixVente": 99.00 },
+      { "idArticle": 36, "qte": 1, "prixVente": 399.00 }
+    ]
+  },
+  {
+    "idVente": 11,
+    "dateVente": "2025-09-05T09:00:00Z",
+    "idClient": 7,
+    "total": 1998.00,
+    "modeVente": "Boutique",
+    "etatVente": "EnCours",
+    "details": [
+      { "idArticle": 14, "qte": 1, "prixVente": 1199.00 },
+      { "idArticle": 18, "qte": 1, "prixVente": 799.00 }
+    ]
+  }
+]

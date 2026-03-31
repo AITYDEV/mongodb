@@ -1,0 +1,9 @@
+[
+  { "idClient": 1, "nom": "Benjelloun", "prenom": "Youssef", "telephone": "+212600111222", "email": "youssef.b@example.com", "adresse": "Casablanca, Maroc", "typeClient": "Particulier" },
+  { "idClient": 2, "nom": "El Amrani", "prenom": "Aicha", "telephone": "+212600222333", "email": "aicha.amrani@example.com", "adresse": "Rabat, Maroc", "typeClient": "Professionnel" },
+  { "idClient": 3, "nom": "Karim", "prenom": "Omar", "telephone": "+212600333444", "email": "omar.karim@example.com", "adresse": "Marrakesh, Maroc", "typeClient": "Particulier" },
+  { "idClient": 4, "nom": "Toumi", "prenom": "Salma", "telephone": "+212600444555", "email": "salma.toumi@example.com", "adresse": "Fes, Maroc", "typeClient": "Particulier" },
+  { "idClient": 5, "nom": "Daoud", "prenom": "Rachid", "telephone": "+212600555666", "email": "rachid.daoud@example.com", "adresse": "Tangier, Maroc", "typeClient": "Professionnel" },
+  { "idClient": 6, "nom": "Ziani", "prenom": "Laila", "telephone": "+212600666777", "email": "laila.ziani@example.com", "adresse": "Agadir, Maroc", "typeClient": "Particulier" },
+  { "idClient": 7, "nom": "Kabbaj", "prenom": "Imane", "telephone": "+212600777888", "email": "imane.kabbaj@example.com", "adresse": "Oujda, Maroc", "typeClient": "Particulier" }
+]

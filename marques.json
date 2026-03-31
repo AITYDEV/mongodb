@@ -1,0 +1,22 @@
+[
+  { "idMarque": 1, "nom": "HP", "description": "Hewlett-Packard - Ordinateurs et imprimantes" },
+  { "idMarque": 2, "nom": "Sony", "description": "Electronique grand public - Audio, TV" },
+  { "idMarque": 3, "nom": "Canon", "description": "Appareils photo et imprimantes" },
+  { "idMarque": 4, "nom": "Apple", "description": "iPhone, MacBook, iPad" },
+  { "idMarque": 5, "nom": "Samsung", "description": "Smartphones, écrans, TV" },
+  { "idMarque": 6, "nom": "Asus", "description": "PC portables et composants" },
+  { "idMarque": 7, "nom": "Lenovo", "description": "PC, portables, workstation" },
+  { "idMarque": 8, "nom": "Microsoft", "description": "Surface, XBox" },
+  { "idMarque": 9, "nom": "LG", "description": "TV, écrans, électroménager" },
+  { "idMarque": 10, "nom": "Bose", "description": "Casques et audio" },
+  { "idMarque": 11, "nom": "DJI", "description": "Drones et caméras" },
+  { "idMarque": 12, "nom": "Xiaomi", "description": "Smartphones et accessoires" },
+  { "idMarque": 13, "nom": "JBL", "description": "Audio portable" },
+  { "idMarque": 14, "nom": "Nintendo", "description": "Consoles de jeux" },
+  { "idMarque": 15, "nom": "Logitech", "description": "Périphériques PC" },
+  { "idMarque": 16, "nom": "Acer", "description": "PC et écrans" },
+  { "idMarque": 17, "nom": "Panasonic", "description": "Audio et caméras" },
+  { "idMarque": 18, "nom": "Razer", "description": "Gamming gear" },
+  { "idMarque": 19, "nom": "Beats", "description": "Casques audio" },
+  { "idMarque": 20, "nom": "Sharp", "description": "Electroménager et électronique" }
+]

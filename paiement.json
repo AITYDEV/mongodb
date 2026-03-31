@@ -1,0 +1,18 @@
+[
+  { "idPaiement": 1, "idVente": 1, "montant": 1547.00, "modePaiement": "Carte", "datePaiement": "2025-03-10T10:30:00Z" },
+  { "idPaiement": 2, "idVente": 2, "montant": 1000.00, "modePaiement": "Virement", "datePaiement": "2025-04-05T15:00:00Z" },
+  { "idPaiement": 3, "idVente": 2, "montant": 916.00, "modePaiement": "Carte", "datePaiement": "2025-04-06T09:00:00Z" },
+  { "idPaiement": 4, "idVente": 3, "montant": 500.00, "modePaiement": "Espece", "datePaiement": "2025-04-20T09:45:00Z" },
+  { "idPaiement": 5, "idVente": 3, "montant": 398.00, "modePaiement": "Carte", "datePaiement": "2025-04-20T10:00:00Z" },
+  { "idPaiement": 6, "idVente": 4, "montant": 1000.00, "modePaiement": "Carte", "datePaiement": "2025-05-02T17:00:00Z" },
+  { "idPaiement": 7, "idVente": 4, "montant": 1085.00, "modePaiement": "Virement", "datePaiement": "2025-05-03T09:00:00Z" },
+  { "idPaiement": 8, "idVente": 5, "montant": 998.00, "modePaiement": "Espece", "datePaiement": "2025-05-15T11:20:00Z" },
+  { "idPaiement": 9, "idVente": 6, "montant": 500.00, "modePaiement": "Cheque", "datePaiement": "2025-06-01T12:15:00Z" },
+  { "idPaiement": 10, "idVente": 6, "montant": 500.00, "modePaiement": "Carte", "datePaiement": "2025-06-02T10:00:00Z" },
+  { "idPaiement": 11, "idVente": 7, "montant": 818.00, "modePaiement": "Espece", "datePaiement": "2025-06-18T18:00:00Z" },
+  { "idPaiement": 12, "idVente": 8, "montant": 2000.00, "modePaiement": "Virement", "datePaiement": "2025-07-03T13:30:00Z" },
+  { "idPaiement": 13, "idVente": 8, "montant": 1796.00, "modePaiement": "Carte", "datePaiement": "2025-07-04T09:10:00Z" },
+  { "idPaiement": 14, "idVente": 9, "montant": 400.00, "modePaiement": "Espece", "datePaiement": "2025-07-20T11:10:00Z" },
+  { "idPaiement": 15, "idVente": 10, "montant": 2315.00, "modePaiement": "Carte", "datePaiement": "2025-08-11T16:00:00Z" },
+  { "idPaiement": 16, "idVente": 11, "montant": 1000.00, "modePaiement": "Espece", "datePaiement": "2025-09-05T09:30:00Z" }
+]

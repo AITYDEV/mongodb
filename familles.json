@@ -1,0 +1,17 @@
+[
+  { "idFamille": 1, "libelle": "Smartphone", "description": "Téléphones mobiles" },
+  { "idFamille": 2, "libelle": "Casque", "description": "Casques audio filaire/BT" },
+  { "idFamille": 3, "libelle": "PC Portable", "description": "Ordinateurs portables" },
+  { "idFamille": 4, "libelle": "Accessoire", "description": "Câbles, housses, chargeurs" },
+  { "idFamille": 5, "libelle": "Ecran", "description": "Moniteurs / Écrans" },
+  { "idFamille": 6, "libelle": "Console", "description": "Consoles de jeu" },
+  { "idFamille": 7, "libelle": "Imprimante", "description": "Imprimantes jet d'encre/laser" },
+  { "idFamille": 8, "libelle": "Tablette", "description": "Tablettes tactiles" },
+  { "idFamille": 9, "libelle": "Disque Dur", "description": "Stockage HDD/SSD" },
+  { "idFamille": 10, "libelle": "Montre", "description": "Montres connectées" },
+  { "idFamille": 11, "libelle": "Caméra", "description": "Appareils photo / caméras" },
+  { "idFamille": 12, "libelle": "Réseau", "description": "Routeurs / Switch" },
+  { "idFamille": 13, "libelle": "TV", "description": "Téléviseurs" },
+  { "idFamille": 14, "libelle": "Projecteur", "description": "Projecteurs vidéo" },
+  { "idFamille": 15, "libelle": "StationAudio", "description": "Equip audio pro" }
+]
